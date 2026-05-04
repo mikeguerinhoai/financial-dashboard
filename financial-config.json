@@ -1,0 +1,38 @@
+{
+  "voice_packages": {
+    "Starter": { "included_calls": 200, "monthly_price": 500, "overage_rate": 1.50 },
+    "Professional": { "included_calls": 500, "monthly_price": 1000, "overage_rate": 1.25 },
+    "Enterprise": { "included_calls": 1500, "monthly_price": 2500, "overage_rate": 1.00 }
+  },
+  "voice_customer_packages": {},
+  "voice_custom_overrides": {},
+  "sms_pricing_tiers": {
+    "Basic":         { "base": 500,   "included_msgs": 5000,   "overage_threshold": 6000,   "cost_per_msg": 0.10, "overage_per_msg": 0.13, "buffer_pct": 1.20 },
+    "Starter":       { "base": 1000,  "included_msgs": 10000,  "overage_threshold": 12000,  "cost_per_msg": 0.10, "overage_per_msg": 0.13, "buffer_pct": 1.20 },
+    "Professional":  { "base": 2000,  "included_msgs": 20000,  "overage_threshold": 24000,  "cost_per_msg": 0.10, "overage_per_msg": 0.13, "buffer_pct": 1.20 },
+    "Scale":         { "base": 4000,  "included_msgs": 40000,  "overage_threshold": 48000,  "cost_per_msg": 0.10, "overage_per_msg": 0.13, "buffer_pct": 1.20 },
+    "Enterprise":    { "base": 8000,  "included_msgs": 80000,  "overage_threshold": 96000,  "cost_per_msg": 0.10, "overage_per_msg": 0.13, "buffer_pct": 1.20 }
+  },
+  "sms_client_tier_assignments": {},
+  "sms_cogs": {
+    "twilio_outbound_sms": 0.0083,
+    "twilio_inbound_sms": 0.0083,
+    "a2p_carrier_fee": 0.0025,
+    "a2p_carrier_fee_inbound": 0.0025,
+    "toll_free_number": 2.15,
+    "10dlc_registration": 6.00,
+    "platform_infrastructure": 2.00,
+    "avg_segments_per_conversation": 6
+  },
+  "test_companies": ["Unicorn", "VMC", "HOAi", "Vantaca"],
+  "benchmarks": {
+    "voice_margin_pct": { "target": 60, "warn": 40 },
+    "voice_cost_per_call": { "target": 1.50, "warn": 3.00 },
+    "sms_margin_pct": { "target": 55, "warn": 40 },
+    "sms_cost_per_convo": { "target": 0.20, "warn": 0.35 },
+    "combined_margin_pct": { "target": 55, "warn": 40 }
+  },
+  "volume_scenarios": { "Low": 100, "Mid": 500, "High": 1500 },
+  "data_start_date": "2025-01-01",
+  "refresh_interval_minutes": 30
+}
